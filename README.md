@@ -1,6 +1,6 @@
 # League Remote
 
-Controle o League of Legends pelo celular, na rede Wi-Fi de casa. Saia do PC durante a fila sem perder a partida.
+Perfil, elo, builds e histórico do League of Legends no PC. E, se quiser, controle a fila e o draft pelo celular, na rede Wi-Fi de casa.
 
 **[Baixar a versão mais recente](../../releases)**
 
@@ -8,9 +8,18 @@ Controle o League of Legends pelo celular, na rede Wi-Fi de casa. Saia do PC dur
 
 ## O que faz
 
+**No PC, sem precisar de celular:**
+
+- Perfil, últimas partidas e campeões mais jogados
+- Escada de elos: clique no seu elo para ver o caminho até o Desafiante, quanto falta e quem é o top 1 do servidor
+- Builds, runas, counters e tier list de todos os campeões
+- Uma janela com essas dicas durante a seleção de campeões
+- Notas do patch
+
+**Com um celular vinculado:**
+
 - Aceitar ou recusar a partida, com aviso no Android
-- Escolher e banir campeões
-- Counters, runas e builds durante o draft
+- Escolher e banir campeões, com counters, runas e builds
 - Cartas, banco e rerrolagem no ARAM
 - Convidar amigos e usar o chat do LoL
 - Ver a partida em andamento e o histórico
@@ -19,7 +28,7 @@ O app nunca aceita, escolhe ou bane sozinho: toda ação parte de um toque seu.
 
 ## Como instalar
 
-Você precisa de um PC com Windows e do League instalado, e de um celular no mesmo Wi-Fi.
+Você precisa de um PC com Windows e do League instalado. O celular é opcional: sem ele, faça só os passos 1 e 2, baixando apenas o `.exe`. Para usar, ele precisa estar no mesmo Wi-Fi do PC.
 
 Usa iPhone? Veja [Como usar no iPhone](#como-usar-no-iphone-safari).
 
