@@ -21,6 +21,8 @@ O app nunca aceita, escolhe ou bane sozinho: toda ação parte de um toque seu.
 
 Você precisa de um PC com Windows e do League instalado, e de um celular no mesmo Wi-Fi.
 
+Usa iPhone? Veja [Como usar no iPhone](#como-usar-no-iphone-safari).
+
 1. Em [Releases](../../releases), baixe o `.exe` e o `.apk` **da mesma versão**.
 2. No PC, abra o `.exe`. No aviso do Windows, toque em **Mais informações > Executar assim mesmo**. O aviso aparece porque o app não tem assinatura digital.
 3. Se o Firewall perguntar, permita o acesso à rede. Sem isso, o celular não encontra o PC.
@@ -29,13 +31,33 @@ Você precisa de um PC com Windows e do League instalado, e de um celular no mes
 
 Se preferir digitar o PIN, compare o código de 4 dígitos nas duas telas e toque em **Permitir** no PC.
 
-### iPhone
+## Como usar no iPhone (Safari)
 
-Não há app para iPhone. Abra no Safari o endereço que aparece na aba **Conexão** do PC e digite o PIN. Funciona só com a página aberta e não avisa quando a partida é encontrada.
+Não há app para iPhone, mas dá para usar pelo Safari, sem instalar nada no celular.
+
+1. No PC, instale e abra o League Remote (passos 1 a 3 acima; o `.apk` não é necessário).
+2. Conecte o iPhone no **mesmo Wi-Fi** do PC.
+3. No PC, abra a aba **Conexão**. Ela mostra o PIN e um endereço parecido com `http://192.168.1.10:8787`.
+4. No iPhone, abra o **Safari** e digite esse endereço completo, com `http://` e o número depois dos dois-pontos.
+5. Digite o PIN e toque em **Conectar**.
+6. O iPhone mostra um código de 4 dígitos. Se o PC mostrar o mesmo código, clique em **Permitir** no PC. Você tem 60 segundos.
+
+**Bom saber:**
+
+- O QR code só funciona no app do Android. No iPhone, use o endereço e o PIN.
+- Não há aviso de partida encontrada. Durante a fila, deixe a página aberta e a tela ligada. Se precisar, aumente o tempo em **Ajustes > Tela e Brilho > Bloqueio Automático**.
+- Se você fechar a aba, terá que digitar o PIN de novo. O PIN muda cada vez que o League Remote é aberto no PC.
+
+**Se a página não abrir:**
+
+- Confira se o iPhone está no mesmo Wi-Fi, e não nos dados móveis nem em uma rede de visitantes.
+- Desligue a VPN do iPhone e do PC, se houver.
+- Veja se o League Remote está aberto no PC e se o endereço da aba **Conexão** ainda é o mesmo.
+- Confira se o Firewall do Windows permite o League Remote.
 
 ## Segurança
 
-- A conversa entre o app e o PC é cifrada e não passa por servidor na internet.
+- A conversa entre o celular e o PC é cifrada e não passa por servidor na internet.
 - Não libere a porta do app no roteador.
 - Para remover um celular, use **Ajustes > Celulares** no PC.
 
