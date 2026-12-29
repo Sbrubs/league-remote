@@ -14,6 +14,8 @@ Perfil, elo, builds e histórico do League of Legends no PC. E, se quiser, contr
 - Escada de elos: clique no seu elo para ver o caminho até o Desafiante, quanto falta e quem é o top 1 do servidor
 - Builds, runas, counters e tier list de todos os campeões
 - Uma janela com essas dicas durante a seleção de campeões
+- Aba **Partida** durante o jogo, com a build do seu campeão, os itens que você já comprou e o placar
+- ARAM: Desordem: aumentos com nota de SS a F. Toque nas três cartas que apareceram para ver a melhor
 - Notas do patch
 
 **Com um celular vinculado:**
@@ -22,7 +24,7 @@ Perfil, elo, builds e histórico do League of Legends no PC. E, se quiser, contr
 - Escolher e banir campeões, com counters, runas e builds
 - Cartas, banco e rerrolagem no ARAM
 - Convidar amigos e usar o chat do LoL
-- Ver a partida em andamento e o histórico
+- Ver a partida em andamento, com as notas dos aumentos, e o histórico
 
 O app nunca aceita, escolhe ou bane sozinho: toda ação parte de um toque seu.
 
